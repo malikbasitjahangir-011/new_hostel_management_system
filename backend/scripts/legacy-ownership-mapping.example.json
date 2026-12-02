@@ -1,0 +1,14 @@
+{
+  "rooms": [
+    {
+      "roomId": "ROOM_OBJECT_ID",
+      "wardenId": "WARDEN_USER_OBJECT_ID"
+    }
+  ],
+  "bookings": [
+    {
+      "bookingId": "BOOKING_OBJECT_ID",
+      "studentId": "STUDENT_USER_OBJECT_ID"
+    }
+  ]
+}

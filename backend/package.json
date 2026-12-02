@@ -1,0 +1,23 @@
+{
+  "name": "hostelhub-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node connection.js",
+    "test": "node --test",
+    "create:admin": "node scripts/createAdmin.js",
+    "reset:admin-password": "node scripts/resetAdminPassword.js",
+    "inspect:legacy-data": "node scripts/inspectLegacyData.js",
+    "migrate:legacy-users": "node scripts/migrateLegacyUsers.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^18.0.10",
+    "express": "^4.21.1",
+    "express-rate-limit": "^8.7.5",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.7.1",
+    "multer": "^2.5.0"
+  }
+}
